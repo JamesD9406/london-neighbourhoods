@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-16",
+ "checked": "2026-12-08",
  "source": "OpenStreetMap contributors (ODbL)",
  "cafes": [
   {
@@ -575,8 +575,8 @@
    "id": "cafe-tim-hortons-19",
    "name": "Tim Hortons",
    "brand": "Tim Hortons",
-   "lat": 43.01276,
-   "lon": -81.19954
+   "lat": 43.01284,
+   "lon": -81.19927
   },
   {
    "id": "cafe-tim-hortons-20",
